@@ -8,3 +8,5 @@
 
 ## Alhambra 0,0 Edición Granada
 - Tabla de quesos
+## Vino tinto con cordero: 
+- El Malbec y el cordero asado.
